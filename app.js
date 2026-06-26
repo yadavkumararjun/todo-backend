@@ -6,7 +6,7 @@ const cors = require("cors");
 const express = require("express");
 require("dotenv").config();
 const MONGO_URL = process.env.MONGO_URL;
-const PORT = process.env.PORT;
+const PORT = process.env.PORT || 3000;
 
 //Local Module
 
