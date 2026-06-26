@@ -1,4 +1,4 @@
-const TodoItem = require("../models/todoItem");
+const TodoItem = require("../models/TodoItem");
 
 exports.getItems = async (req, res) => {
     try{
